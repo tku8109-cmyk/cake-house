@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-image: url('https://i.pinimg.com/1200x/91/cc/f1/91ccf1dc0595019173855379cdc172da.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+      color: #f5679b;
+      padding: 20px;
+    }
+
+    h2 {
+      color: #f5679b;
+    }
+
+    label, b {
+      color: #f5679b;
+    }
+
+    input, select, textarea {
+      font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+      font-size: 1em;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      padding: 8px;
+      width: 300px;
+      max-width: 100%;
+      color: #4b2c3a;
+     }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background-color: #f5679b;
+      color: white;
+      border: none;
+      cursor: pointer;
+      width: 180px;
+      padding: 10px;
+      font-weight: bold;
+      font-size: 1em;
+      border-radius: 5px;
+    }
+
+    button:hover {
+      background-color: #d34d84;
+    }
+
+    .form-section {
+      margin-bottom: 15px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+      margin-left: 10px;
+    }
+
+    .map-container {
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    iframe {
+      border: 3px solid #f5679b;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 600px;
+      height: 350px;
+    }
+
+    .map-text {
+      margin-top: 10px;
+      font-size: 1em;
+      color: #4b2c3a;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>🍩 Bakery Customer Survey</h2>
+
+  <form>
+    <!-- Survey sections here (same as before) -->
+    <div class="form-section">
+      <label><b>Your Name:</b></label><br>
+      <input type="text" placeholder="Enter your full name" required>
+    </div>
+
+    <div class="form-section">
+      <label><b>Email:</b></label><br>
+      <input type="email" placeholder="example@email.com" required>
+    </div>
+
+    <div class="form-section">
+      <label><b>Favorite Dessert In Our Shop:</b></label><br>
+      <select required>
+        <option value="">Choose one...</option>
+        <option>Cake</option>
+        <option>Donut</option>
+        <option>Pie</option>
+        <option>Cookies</option>
+        <option>Brownies</option>
+        <option>Cupcakes</option>
+      </select>
+    </div>
+
+    <div class="form-section">
+      <label><b>How Would You Rate Your Experience?</b></label><br>
+      <input type="radio" name="rate" required> ⭐ Excellent
+      <br><input type="radio" name="rate"> 😊 Good
+      <br><input type="radio" name="rate"> 😐 Average
+      <br><input type="radio" name="rate"> 🙁 Poor
+    </div>
+
+    <div class="form-section">
+      <label><b>What Do You Like Most?</b></label><br>
+      <input type="checkbox"> Taste
+      <input type="checkbox"> Price
+      <input type="checkbox"> Presentation
+      <input type="checkbox"> Variety
+      <input type="checkbox"> Customer Service
+    </div>
+
+    <div class="form-section">
+      <label><b>Favorite Cake Flavor:</b></label><br>
+      <select required>
+        <option value="">Select a flavor...</option>
+        <option>Chocolate</option>
+        <option>Vanilla</option>
+        <option>Red Velvet</option>
+        <option>Strawberry</option>
+        <option>Black Forest</option>
+        <option>Ube</option>
+      </select>
+    </div>
+
+    <div class="form-section">
+      <label><b>Any Suggestions To Improve Our Bakery?</b></label><br>
+      <textarea placeholder="Write your suggestions here..." rows="4" cols="40"></textarea>
+    </div>
+
+    <div class="form-section">
+      <label><b>Phone Number (optional):</b></label><br>
+      <input type="text" placeholder="09XXXXXXXXX">
+    </div>
+
+    <div class="form-section">
+      <label><b>Your Age:</b></label><br>
+      <input type="number" placeholder="Enter your age" min="1" max="120">
+    </div>
+
+    <div class="form-section">
+      <label><b>Would You Recommend Us To A Friend?</b></label><br>
+      <input type="radio" name="recommend" required> Yes
+      <input type="radio" name="recommend"> No
+    </div>
+
+    <button type="submit">Submit Survey</button>
+  </form>
+
+
+  <div class="map-container">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3861.345792011573!2d121.1055005!3d14.6466225!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3397b91a19c17377%3A0x8b6f5adf283c3e4a!2sMarikina!5e0!3m2!1sen!2sph!4v1702358600000!5m2!1sen!2sph" allowfullscreen="" loading="lazy"></iframe>
+    <div class="map-text">
+      📍 We are located here: Sweet Delights Bakery, Marikina City
+    </div>
+  </div>
+
+</body>
+</html>

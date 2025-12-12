@@ -1,0 +1,178 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bakery Job Application Form</title>
+  <style>
+    body {
+      background-image: url('https://i.pinimg.com/736x/de/2e/ef/de2eefc8c19d30c8256f7373a083d718.jpg');
+      background-size: cover;
+      background-repeat: no-repeat;
+      font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+      color: #f5679b;
+      padding: 20px;
+    }
+
+    h1, h2 {
+      color: #f5679b;
+    }
+
+    label, b {
+      color: #f5679b;
+    }
+
+    input, select, textarea {
+      font-family: 'Arial Rounded MT Bold', Arial, sans-serif;
+      font-size: 1em;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      padding: 8px;
+      width: 300px;
+      max-width: 100%;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    button {
+      background-color: #f5679b;
+      color: white;
+      border: none;
+      cursor: pointer;
+      width: 200px;
+      padding: 10px;
+      font-weight: bold;
+      font-size: 1em;
+      border-radius: 5px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: #d34d84;
+    }
+
+    .form-section {
+      margin-bottom: 25px;
+    }
+
+    input[type="radio"], input[type="checkbox"] {
+      width: auto;
+      margin-right: 5px;
+      margin-left: 10px;
+    }
+
+    .iframe-container {
+      margin-top: 40px;
+      text-align: center;
+    }
+
+    iframe {
+      border: 3px solid #f5679b;
+      border-radius: 10px;
+      width: 80%;
+      max-width: 600px;
+      height: 350px;
+      margin-bottom: 10px;
+    }
+
+    .iframe-caption {
+      font-size: 1em;
+      color: #4b2c3a;
+      margin-bottom: 30px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Bakery Job Application Form</h1>
+
+  <form>
+    <div class="form-section">
+      <h2>Personal Information</h2>
+      <label>Full Name:</label><br>
+      <input type="text" name="fullname" required><br>
+
+      <label>Date of Birth:</label><br>
+      <input type="date" name="dob" required><br>
+
+      <label>Gender:</label><br>
+      <input type="radio" name="gender" value="Male"> Male
+      <input type="radio" name="gender" value="Female"> Female
+      <input type="radio" name="gender" value="Other"> Other<br>
+
+      <label>Phone Number:</label><br>
+      <input type="tel" name="phone" required><br>
+
+      <label>Email Address:</label><br>
+      <input type="email" name="email"><br>
+
+      <label>Address:</label><br>
+      <textarea name="address" rows="3"></textarea>
+    </div>
+
+    <div class="form-section">
+      <h2>Position Details</h2>
+      <label>Position Applying For:</label><br>
+      <select name="position">
+        <option value="Baker">Baker</option>
+        <option value="Pastry Chef">Pastry Chef</option>
+        <option value="Cake Decorator">Cake Decorator</option>
+        <option value="Cashier">Cashier</option>
+        <option value="Helper">Helper / Assistant</option>
+      </select><br>
+
+      <label>Available Start Date:</label><br>
+      <input type="date" name="start_date"><br>
+
+      <label>Employment Type:</label><br>
+      <input type="radio" name="employment" value="Full-time"> Full-Time
+      <input type="radio" name="employment" value="Part-time"> Part-Time
+    </div>
+
+    <div class="form-section">
+      <h2>Experience & Skills</h2>
+      <label>Do you have previous bakery experience?</label><br>
+      <input type="radio" name="experience" value="Yes"> Yes
+      <input type="radio" name="experience" value="No"> No<br>
+
+      <label>Describe your experience:</label><br>
+      <textarea name="exp_details" rows="3"></textarea><br>
+
+      <label>List baking or customer service skills:</label><br>
+      <textarea name="skills" rows="3"></textarea>
+    </div>
+
+    <div class="form-section">
+      <h2>Emergency Contact</h2>
+      <label>Contact Name:</label><br>
+      <input type="text" name="emergency_name"><br>
+
+      <label>Relationship:</label><br>
+      <input type="text" name="emergency_relation"><br>
+
+      <label>Contact Number:</label><br>
+      <input type="tel" name="emergency_phone">
+    </div>
+
+    <div class="form-section">
+      <h2>Declaration</h2>
+      <p>I declare that all information provided is true.</p>
+
+      <label>Signature (Type Your Name):</label><br>
+      <input type="text" name="signature" required><br>
+
+      <label>Date:</label><br>
+      <input type="date" name="signature_date" required>
+    </div>
+
+    <button type="submit">Submit Application</button>
+  </form>
+
+  <div class="iframe-container">
+    <iframe src="https://youtu.be/DD-PEGPb3j4?si=15MCP_9kl15PkXWJ" allowfullscreen="" loading="lazy"></iframe>
+    <div class="iframe-caption">🎥 Take a tour of our bakery and see our delicious creations!</div>
+  </div>
+
+</body>
+</html>
